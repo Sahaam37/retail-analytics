@@ -1,0 +1,14 @@
+{
+  "net_revenue": 8278519.424000001,
+  "gross_sales": 8641274.894000001,
+  "total_returns": 362755.47,
+  "return_rate_pct": 4.197939244495928,
+  "unique_customers": 4370,
+  "unique_invoices": 18530,
+  "unique_products": 3683,
+  "countries": 37,
+  "aov": 466.3397136535349,
+  "median_order": 302.57,
+  "date_min": "2010-12-01",
+  "date_max": "2011-12-09"
+}
