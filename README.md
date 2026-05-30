@@ -6,6 +6,18 @@ An end-to-end exploratory data analysis project on the UK Online Retail dataset 
 > 
 > *Hosted on Streamlit Community Cloud — may take ~30 seconds to wake from sleep if no one has visited recently.*
 
+---
+
+![Dashboard Overview](dashboard-overview.png)
+
+*Page 1: business overview with KPIs, revenue trends, geography, products, and categories.*
+
+![Customer Analysis](dashboard-customer.png)
+
+*Page 2: customer lookup with RFM segments and per-customer profiles.*
+
+---
+
 ## What's in this project
 
 - **Five Jupyter notebooks** walking through data quality, cleaning, revenue analysis, RFM customer segmentation, and product category analysis
