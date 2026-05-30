@@ -2,7 +2,9 @@
 
 An end-to-end exploratory data analysis project on the UK Online Retail dataset (Dec 2010 – Dec 2011), with an interactive Streamlit dashboard.
 
-> 🌐 **Live dashboard:** [streamlit.app link — will be added after deployment]
+> 🌐 **Live dashboard:** [sahaam-uk-retail-analytics.streamlit.app](https://sahaam-uk-retail-analytics.streamlit.app/)
+> 
+> *Hosted on Streamlit Community Cloud — may take ~30 seconds to wake from sleep if no one has visited recently.*
 
 ## What's in this project
 
